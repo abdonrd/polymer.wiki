@@ -2,4 +2,4 @@ Welcome to the Polymer Wiki. These pages are primarily intended for those who wi
 
 Please refer to the sidebar (on the right) for details on Project Management, Contributing to Polymer, and Documentation.
 
-If you are looking for more information on using Polymer, please visit our [the Polymer portal](https://www.polymer-project.org/) and follow us on [Twitter](https://twitter.com/Polymer)!
+If you are looking for more information on using Polymer, please visit our [the Polymer portal](https://www.polymer-project.org) and follow us on [Twitter](https://twitter.com/Polymer)!
