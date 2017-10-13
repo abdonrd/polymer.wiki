@@ -1,3 +1,3 @@
 ### Want to contribute to this Wiki?
 
-[Fork it and send a pull request.](https://github.com/Polymer/polymer-wiki)
+[Fork it and send a pull request](https://github.com/Polymer/polymer-wiki).
