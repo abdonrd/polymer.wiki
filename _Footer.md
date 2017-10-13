@@ -1,1 +1,1 @@
-[polymer-project.org](https://www.polymer-project.org) - Folow us on Twitter [@Polymer](https://twitter.com/Polymer)
+[polymer-project.org](https://www.polymer-project.org) - Twitter [@Polymer](https://twitter.com/Polymer)
